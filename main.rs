@@ -1,8 +1,8 @@
-use std::io;
-
+fuse std::io;
+// owner yassin.al.amrouss and i am going to use ur code
 fn main(){
 
-let mut num1 = String::new();println!("Enter your number sir:");
+let mut num1 = String::new();println!("Enter your number sfir:");
 io::stdin().read_line(&mut num1).unwrap();
 let num1: f64 = num1.trim().parse().unwrap();
 
